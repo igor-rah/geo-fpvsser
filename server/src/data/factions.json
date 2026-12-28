@@ -1,0 +1,172 @@
+[
+  {
+    "id": "nato_recon",
+    "name": "Объединённое командование разведки (JSOC / NATO)",
+    "shortName": "JSOC-ATLANTIC",
+    "code": "NATO-ISR",
+    "region": "Евроатлантика",
+    "description": "Спутниковая видовая разведка и высокоточные удары на стратегических театрах Евразии и Ближнего Востока.",
+    "hudAccent": "#06b6d4",
+    "hudSecondary": "#38bdf8",
+    "emblem": "✦",
+    "opponents": ["eastern_stratcom", "middle_east_guard", "pacific_dragon"],
+    "weapons": [
+      {
+        "id": "fpv",
+        "name": "Switchblade-600 / FPV-Барраж",
+        "designation": "LM-600 BLOCK II",
+        "description": "Барражирующий боеприпас ближнего действия. Минимальное КВО, малый радиус поражения, прямой видеоканал от первого лица.",
+        "blastRadiusMeters": 65,
+        "cepMeters": 6,
+        "flightTimeSeconds": 11,
+        "cameraMode": "fpv"
+      },
+      {
+        "id": "missile",
+        "name": "AGM-158 JASSM-ER",
+        "designation": "CRUISE-STEALTH",
+        "description": "Крылатая ракета большой дальности с проникающей БЧ. Широкий радиус поражения, контроль по спутниковому EO/FLIR-каналу.",
+        "blastRadiusMeters": 210,
+        "cepMeters": 22,
+        "flightTimeSeconds": 10,
+        "cameraMode": "satellite"
+      }
+    ]
+  },
+  {
+    "id": "eastern_stratcom",
+    "name": "Центр космической разведки (Восточный округ)",
+    "shortName": "ЦКР-ВОСТОК",
+    "code": "RU-STRAT",
+    "region": "Евразия",
+    "description": "Оперативный анализ космических снимков, вскрытие позиций ПВО, аэродромов и логистических узлов вероятного противника.",
+    "hudAccent": "#10b981",
+    "hudSecondary": "#34d399",
+    "emblem": "★",
+    "opponents": ["nato_recon", "nordic_watch", "pacific_dragon"],
+    "weapons": [
+      {
+        "id": "fpv",
+        "name": "Ланцет-3М / FPV-Ударный",
+        "designation": "ИЗД. 52-М",
+        "description": "Высокоточный барражирующий боеприпас. Сверхмалое КВО, телеметрия в реальном времени, обрыв видеосигнала при контакте.",
+        "blastRadiusMeters": 70,
+        "cepMeters": 7,
+        "flightTimeSeconds": 11,
+        "cameraMode": "fpv"
+      },
+      {
+        "id": "missile",
+        "name": "9М723 / Крылатая ракета",
+        "designation": "ОТРК-М",
+        "description": "Оперативно-тактическая ракета с фугасной БЧ. Большая зона поражения, объективный контроль через орбитальную оптику и ИК.",
+        "blastRadiusMeters": 230,
+        "cepMeters": 25,
+        "flightTimeSeconds": 10,
+        "cameraMode": "satellite"
+      }
+    ]
+  },
+  {
+    "id": "pacific_dragon",
+    "name": "Тихоокеанское управление OSINT (INDOPAC)",
+    "shortName": "INDOPAC-INT",
+    "code": "PAC-GEO",
+    "region": "Индо-Тихоокеанский регион",
+    "description": "Мониторинг военно-морских верфей, авиабаз и береговых РЛС в бассейне Тихого океана и Юго-Восточной Азии.",
+    "hudAccent": "#f59e0b",
+    "hudSecondary": "#fbbf24",
+    "emblem": "◈",
+    "opponents": ["nato_recon", "eastern_stratcom"],
+    "weapons": [
+      {
+        "id": "fpv",
+        "name": "CH-901 Loitering FPV",
+        "designation": "UAV-L901",
+        "description": "Компактный дрон-камикадзе для точечного поражения РЛС и укрытий. Высокая точность наведения.",
+        "blastRadiusMeters": 60,
+        "cepMeters": 6,
+        "flightTimeSeconds": 11,
+        "cameraMode": "fpv"
+      },
+      {
+        "id": "missile",
+        "name": "DF-17 / Гиперзвуковой блок",
+        "designation": "HGV-17",
+        "description": "Высокоскоростная ракета с мощной кинетической и фугасной волной. Наблюдение со спутника в режимах EO/FLIR.",
+        "blastRadiusMeters": 240,
+        "cepMeters": 28,
+        "flightTimeSeconds": 10,
+        "cameraMode": "satellite"
+      }
+    ]
+  },
+  {
+    "id": "middle_east_guard",
+    "name": "Ближневосточное управление стратегической разведки",
+    "shortName": "LEV-SIGINT",
+    "code": "ME-OPTIC",
+    "region": "Ближний Восток",
+    "description": "Выявление замаскированных позиций ПВО, пустынных полигонов и командных бункеров с использованием оптики и OSINT.",
+    "hudAccent": "#f97316",
+    "hudSecondary": "#fb923c",
+    "emblem": "▲",
+    "opponents": ["nato_recon", "nordic_watch"],
+    "weapons": [
+      {
+        "id": "fpv",
+        "name": "Harop / FPV-Охотник",
+        "designation": "SEAD-FPV",
+        "description": "Противорадиолокационный и ударный дрон-камикадзе. Идеален для точечных целей и минимизации сопутствующего ущерба.",
+        "blastRadiusMeters": 68,
+        "cepMeters": 5,
+        "flightTimeSeconds": 11,
+        "cameraMode": "fpv"
+      },
+      {
+        "id": "missile",
+        "name": "Delilah / Тактическая КР",
+        "designation": "CM-DLH",
+        "description": "Крылатая ракета с большой зоной поражения. Спутниковая фиксация удара в оптическом и тепловизионном диапазоне.",
+        "blastRadiusMeters": 200,
+        "cepMeters": 20,
+        "flightTimeSeconds": 10,
+        "cameraMode": "satellite"
+      }
+    ]
+  },
+  {
+    "id": "nordic_watch",
+    "name": "Северный директорат арктического мониторинга",
+    "shortName": "NORD-SAR",
+    "code": "ARC-ISR",
+    "region": "Северная Европа и Арктика",
+    "description": "Скрытная разведка баз подводного флота, арктических аэродромов и узлов дальней радиолокации.",
+    "hudAccent": "#a855f7",
+    "hudSecondary": "#c084fc",
+    "emblem": "❖",
+    "opponents": ["eastern_stratcom", "middle_east_guard"],
+    "weapons": [
+      {
+        "id": "fpv",
+        "name": "Nord-Strike FPV",
+        "designation": "NS-4K",
+        "description": "Морозостойкий FPV-дрон повышенной точности с аналоговым видеолинком.",
+        "blastRadiusMeters": 65,
+        "cepMeters": 6,
+        "flightTimeSeconds": 11,
+        "cameraMode": "fpv"
+      },
+      {
+        "id": "missile",
+        "name": "NSM / JSM Block 1A",
+        "designation": "JSM-NOR",
+        "description": "Малозаметная крылатая ракета для поражения укреплённых прибрежных и наземных объектов.",
+        "blastRadiusMeters": 215,
+        "cepMeters": 21,
+        "flightTimeSeconds": 10,
+        "cameraMode": "satellite"
+      }
+    ]
+  }
+]
